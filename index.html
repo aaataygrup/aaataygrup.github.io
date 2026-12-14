@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AAAtayGrup | Mobil Uygulama ve Yazılım Geliştirme</title>
+    <style>
+        :root {
+            --primary: #1e293b;
+            --accent: #2563eb;
+            --bg: #f8fafc;
+            --card: #ffffff;
+            --text: #334155;
+            --muted: #64748b;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            color: #ffffff;
+            padding: 3.5rem 1.5rem;
+            text-align: center;
+        }
+        header h1 {
+            font-size: 2.2rem;
+            letter-spacing: -0.5px;
+            margin-bottom: 0.5rem;
+        }
+        header p {
+            color: #cbd5e1;
+            max-width: 600px;
+            margin: 0 auto;
+            font-size: 1.05rem;
+        }
+        main {
+            max-width: 1000px;
+            margin: 2.5rem auto;
+            padding: 0 1.5rem;
+        }
+        .section-title {
+            font-size: 1.35rem;
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 0.5rem;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+        .card {
+            background: var(--card);
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 1.5rem;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .badge {
+            display: inline-block;
+            font-size: 0.75rem;
+            font-weight: 600;
+            padding: 0.2rem 0.6rem;
+            border-radius: 999px;
+            margin-bottom: 0.75rem;
+            width: fit-content;
+        }
+        .badge-live { background: #dcfce7; color: #166534; }
+        .badge-test { background: #fef3c7; color: #92400e; }
+        .card h2 {
+            font-size: 1.25rem;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+        .card p {
+            font-size: 0.95rem;
+            color: var(--muted);
+            margin-bottom: 1.25rem;
+        }
+        .links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            border-top: 1px solid #f1f5f9;
+            padding-top: 1rem;
+        }
+        .links a {
+            text-decoration: none;
+            font-size: 0.875rem;
+            font-weight: 500;
+            color: var(--accent);
+        }
+        .links a:hover { text-decoration: underline; }
+        footer {
+            text-align: center;
+            padding: 2rem 1.5rem;
+            color: var(--muted);
+            font-size: 0.875rem;
+            border-top: 1px solid #e2e8f0;
+            margin-top: 3rem;
+        }
+        footer a { color: var(--accent); text-decoration: none; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>AAAtayGrup</h1>
+    <p>Günlük yaşamı kolaylaştıran, sosyal fayda odaklı Android mobil uygulamaları ve dijital çözümler.</p>
+</header>
+
+<main>
+    <h2 class="section-title">Uygulamalarımız</h2>
+    <div class="grid">
+        <div class="card">
+            <div>
+                <span class="badge badge-live">Google Play'de Yayında</span>
+                <h2>PatiAdım</h2>
+                <p>Günlük adımlarınızı takip ederken biriktirdiğiniz puanlarla sokak hayvanları için mama desteğine dönüşüm sağlayan sağlıklı yaşam ve sosyal sorumluluk uygulaması.</p>
+            </div>
+            <div class="links">
+                <a href="https://play.google.com/store/apps/details?id=com.aaataygrup.patiadim" target="_blank" rel="noopener">Google Play</a>
+                <a href="/patiadim-gizlilik.html">Gizlilik Politikası</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <div>
+                <span class="badge badge-live">Google Play'de Yayında</span>
+                <h2>Ödev Takip</h2>
+                <p>Öğrencilerin ders programlarını, günlük ödevlerini ve çalışma sürelerini düzenli bir şekilde planlamalarını sağlayan pratik eğitim asistanı.</p>
+            </div>
+            <div class="links">
+                <a href="https://play.google.com/store/apps/details?id=com.aaataygrup.odevtakip" target="_blank" rel="noopener">Google Play</a>
+                <a href="/odevtakip-gizlilik.html">Gizlilik Politikası</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <div>
+                <span class="badge badge-test">Geliştirme & Test</span>
+                <h2>İlaç Prospektüs</h2>
+                <p>İlaç kutuları üzerindeki karekod ve barkodları okutarak güncel kullanma talimatı (prospektüs) bilgilerine hızlı erişim sağlayan sağlık yardımcı uygulaması.</p>
+            </div>
+            <div class="links">
+                <a href="/ilacprospektus-gizlilik.html">Gizlilik Politikası</a>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer>
+    <p>İletişim & Destek: <a href="mailto:aaatay.grup@gmail.com">aaatay.grup@gmail.com</a></p>
+    <p style="margin-top: 0.4rem;">© 2026 AAAtayGrup. Tüm hakları saklıdır.</p>
+</footer>
+
+</body>
+</html>
